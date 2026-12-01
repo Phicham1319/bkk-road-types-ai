@@ -1,0 +1,3 @@
+# ไลบรารีที่ติดตั้งเพิ่มบน Google Colab (torch มีให้อยู่แล้ว)
+ultralytics>=8.2     # YOLO
+open_clip_torch>=2.24  # CLIP

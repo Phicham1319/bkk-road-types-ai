@@ -1,0 +1,26 @@
+# ไลบรารีสำหรับ "เครื่องเรา" (ไม่มี torch เพราะ YOLO/CLIP รันบน Colab)
+# เลขขั้นต่ำ = รุ่นที่เก่าสุดที่ยอมรับ, เลข < = กันรุ่นใหญ่ใหม่ที่อาจทำโค้ดพัง
+
+# --- ตารางข้อมูล ---
+pandas>=2.2,<3
+numpy>=1.26
+pyarrow>=15          # อ่าน/เขียน parquet
+duckdb>=1.0          # SQL บนไฟล์ parquet
+
+# --- รูปภาพ ---
+pillow>=10           # เปิดรูปเพื่อเช็กว่าเสียไหม
+
+# --- Data Science ---
+scikit-learn>=1.4    # K-Means, PCA, silhouette
+
+# --- Dashboard ---
+streamlit>=1.36
+plotly>=5.22
+
+# --- Notebook ---
+ipykernel>=6.29
+
+# --- Web scraping / API ---
+lxml>=5              # ตัวอ่าน HTML ที่ bs4 เรียกใช้
+requests>=2.31       # ส่งคำขอไปยังเว็บ/API
+beautifulsoup4>=4.12 # แกะ HTML เป็นข้อมูล (ตอน import ใช้ชื่อ bs4)

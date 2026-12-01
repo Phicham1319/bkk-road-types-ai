@@ -221,3 +221,28 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==========================================================
+# ส่วนของโปรเจค bkk-road-types-ai
+# ==========================================================
+# --- ข้อมูลดิบ: ห้ามขึ้น git ทั้งหมด ---
+# ใช้ /* ไม่ใช้ / เพราะ data/raw/cctv_images เป็น symlink
+# (pattern ที่ลงท้ายด้วย / จะจับเฉพาะโฟลเดอร์จริง ไม่จับ symlink)
+data/raw/*
+data/interim/*
+# ยกเว้น .gitkeep ไว้ให้ git จำโฟลเดอร์ว่างได้
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+# data/processed ไม่ ignore: ตารางสรุปเล็ก ๆ ที่ dashboard ใช้
+
+# --- กันรูปและไฟล์บีบอัดทุกที่ (ด่านที่สอง) ---
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.zip
+
+.DS_Store
+
+# --- กันไฟล์น้ำหนักโมเดล (YOLO = .pt, CLIP = .pth / .safetensors) ---
+*.pt
+*.pth
+*.safetensors
