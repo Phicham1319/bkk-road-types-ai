@@ -246,3 +246,6 @@ data/interim/*
 *.pt
 *.pth
 *.safetensors
+
+# --- log ของ pipeline ---
+logs/
