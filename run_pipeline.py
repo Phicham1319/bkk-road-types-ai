@@ -4,6 +4,7 @@
   external : fetch_weather, fetch_osm, scrape_stations   ข้อมูลเสริม 3 แหล่ง (มี cache)
   clean    : clean_data       ติดป้ายรูปเสีย/ค้าง/นอกเวลา
   mart     : build_mart       ตารางสรุปสำหรับวิเคราะห์และ dashboard
+  analyze  : analyze          จัดกลุ่ม + ตรวจกับ OSM + ตัวชี้วัดการจราจร (k ตาม silhouette)
 
 YOLO (Step 2) และ CLIP (Step 2b) ใช้ GPU จึงรันบน Colab แยก -> pipeline แค่ "ตรวจว่ามีผลลัพธ์แล้ว"
 
@@ -29,6 +30,7 @@ STEPS = [
     ("external", "scrape_stations.py"),
     ("clean", "clean_data.py"),
     ("mart", "build_mart.py"),
+    ("analyze", "analyze.py"),
 ]
 # ผลจาก Colab ที่ต้องมีก่อนขั้น clean/mart
 COLAB_OUTPUTS = [

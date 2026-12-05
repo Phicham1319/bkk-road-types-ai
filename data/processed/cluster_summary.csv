@@ -1,0 +1,4 @@
+cluster_name,n_cameras,main_osm,median_lanes,elevated_share,station_m,peak_hour,peak_strength,weekend_ratio,rain_ratio
+ถนนสายหลักในเมือง,61,primary,4.0,0.3,596.0,17,1.45,0.68,0.99
+ทางด่วน/ถนนใหญ่มุมสูง,17,primary,3.0,0.65,826.0,17,1.47,0.78,0.98
+ทางแยกย่านตึกแถว,22,secondary,4.0,0.27,1550.0,7,1.42,0.74,0.97
