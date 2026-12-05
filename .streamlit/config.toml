@@ -1,0 +1,12 @@
+# ไม่ส่งสถิติการใช้งานของ dashboard ไปให้ Streamlit
+[browser]
+gatherUsageStats = false
+
+# ธีมโทนสว่าง สะอาด สีหลักน้ำเงิน
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#F5F7FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+font = "sans serif"
